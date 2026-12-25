@@ -354,9 +354,9 @@ Contributions, issues and feature requests are welcome.
 
 ---
 
-## 👤 Author
-
-Designed and maintained by **[Dhruva Khare](https://github.com/kharedhruva-tech)**.
+## 👤 Authors
+FrontEnd Designed and Team Leaded by **[M. Jai manikanta](https://github.com/Learner-dev-coder)**.
+BackEnd Maintained by **[Dhruva Khare](https://github.com/kharedhruva-tech)**.
 
 ## 📄 License
 
