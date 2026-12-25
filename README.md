@@ -355,8 +355,9 @@ Contributions, issues and feature requests are welcome.
 ---
 
 ## 👤 Authors
-FrontEnd Designed and Team Leaded by **[M. Jai manikanta](https://github.com/Learner-dev-coder)**.
-BackEnd Maintained by **[Dhruva Khare](https://github.com/kharedhruva-tech)**.
+FrontEnd Designed and Team Leaded by **[M. Jai manikanta](https://github.com/Learner-dev-coder)**. **[LinkedIn](https://www.linkedin.com/in/m-jai-manikanta-b530693bb/)**.
+BackEnd Maintained by **[Dhruva Khare](https://github.com/kharedhruva-tech)**. **[LinkedIn](https://www.linkedin.com/in/dhruva-khare-6ba6b7391/)**.
+PPT Designed by **[Rohan Ahirwar] [LinkedIn](https://www.linkedin.com/in/rohan-ahirwar-2aa4a63a9/)**.
 
 ## 📄 License
 
